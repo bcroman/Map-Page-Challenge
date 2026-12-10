@@ -46,3 +46,17 @@ body {
 .search-bar a {
   font-size: 12px;
 }
+
+/* Main Content */
+.property-list {
+  width: 40%;
+  height: 80vh;
+  overflow-y: auto;
+  background-color: #e5e5e5;
+}
+
+.map-section {
+  width: 60%;
+  height: 80vh;
+  background-color: #ccc;
+}
