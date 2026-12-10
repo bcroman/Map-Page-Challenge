@@ -20,3 +20,29 @@ body {
 .nav-link:hover {
   opacity: 0.7;
 }
+
+/* Search and Filter Bar */
+.search-bar {
+  background-color: #eee;
+  border-bottom: 2px solid #333;
+}
+
+.search-bar label {
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 14px;
+}
+
+.search-bar .form-control {
+  border: 2px solid #999;
+  border-radius: 8px;
+}
+
+.search-bar .btn {
+  border-radius: 20px;
+  padding: 6px 25px;
+}
+
+.search-bar a {
+  font-size: 12px;
+}
